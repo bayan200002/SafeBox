@@ -1,0 +1,31 @@
+{
+  "dependencyCount": 120,
+  "displayTargetFile": "package-lock.json",
+  "filesystemPolicy": false,
+  "filtered": {
+    "ignore": [],
+    "patch": []
+  },
+  "hasUnknownVersions": false,
+  "ignoreSettings": {
+    "adminOnly": false,
+    "autoApproveIgnores": false,
+    "disregardFilesystemIgnores": false,
+    "reasonRequired": false
+  },
+  "isPrivate": true,
+  "licensesPolicy": {
+    "orgLicenseRules": null,
+    "severities": null
+  },
+  "ok": true,
+  "org": "bayans108",
+  "packageManager": "npm",
+  "path": "C:\\Users\\dell\\Desktop\\سكيور2\\SafeBox-Backend-Extended\\SafeBox-Backend",
+  "policy": "",
+  "projectName": "safebox-backend",
+  "summary": "No known vulnerabilities",
+  "targetFile": "",
+  "uniqueCount": 0,
+  "vulnerabilities": []
+}

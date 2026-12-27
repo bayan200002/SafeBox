@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeBox | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page">
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="logo"><div class="logo-icon">S</div><h1>SafeBox</h1></div>
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="#myFiles">My Files</a>
+        <a href="#folders">Folders</a>
+        <a href="#sharedFiles">Shared Files</a>
+      </nav>
+      <button id="logoutButton" class="logout-button">Log Out</button>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="dashboard-header">
+        <div><h2>Dashboard</h2><p>Manage your secure files in one place.</p></div>
+        <div class="user-info">
+          <div class="user-avatar" id="userAvatar">U</div>
+          <span id="userName">User</span>
+        </div>
+      </header>
+
+      <section class="welcome-section">
+        <h2 id="welcomeMessage">Welcome to SafeBox!</h2>
+        <p>Your files are protected and ready whenever you need them.</p>
+      </section>
+
+      <section class="dashboard-stats">
+        <div class="stat-card"><h3>Total Files</h3><p id="totalFiles">0</p></div>
+        <div class="stat-card"><h3>Folders</h3><p id="totalFolders">0</p></div>
+        <div class="stat-card"><h3>Shared Files</h3><p id="totalShared">0</p></div>
+      </section>
+
+      <section class="files-section" id="myFiles">
+        <div class="section-header">
+          <div><h2>My Files</h2><p>Your uploaded files</p></div>
+          <div class="upload-controls">
+            <label class="visually-hidden" for="uploadFolderSelect">Filter files by folder</label>
+            <select id="uploadFolderSelect" aria-label="Filter files by folder"><option value="all">All Folders</option></select>
+            <button id="uploadButton" type="button">+ Upload File</button>
+            <input type="file" id="fileInput" hidden accept=".pdf,.docx,.xlsx,.jpg,.jpeg,.png">
+          </div>
+        </div>
+        <div id="filesContainer" class="files-container"><p>Loading files...</p></div>
+      </section>
+
+      <section class="folders-section" id="folders">
+        <div class="section-header">
+          <div><h2>My Folders</h2><p>Organize your files</p></div>
+          <button id="createFolderButton" type="button">+ New Folder</button>
+        </div>
+        <div id="foldersContainer" class="folders-container"><p>Loading folders...</p></div>
+      </section>
+
+      <section class="files-section" id="sharedFiles">
+        <div class="section-header">
+          <div><h2>Shared Files</h2><p>Manage your file sharing links</p></div>
+        </div>
+        <div id="sharedContainer" class="files-container"><p>Loading shared files...</p></div>
+      </section>
+    </main>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

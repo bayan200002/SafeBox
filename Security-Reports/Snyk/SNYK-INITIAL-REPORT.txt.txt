@@ -1,0 +1,146 @@
+ Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Improper Neutralization of Null Byte or NUL Character
+   Finding ID: SNYK-JS-TAR-23314577
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314577
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Improper Handling of Highly Compressed Data (Data Amplification)
+   Finding ID: SNYK-JS-TAR-23314599
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314599
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-TAR-23314602
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314602
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-TAR-23314605
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314605
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Allocation of Resources Without Limits or Throttling
+   Finding ID: SNYK-JS-TAR-23314608
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314608
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Inefficient Algorithmic Complexity
+   Finding ID: SNYK-JS-TAR-23314611
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314611
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Insufficient Verification of Data Authenticity
+   Finding ID: SNYK-JS-TAR-23314614
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314614
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+ ✗ [HIGH] Insufficient Verification of Data Authenticity
+   Finding ID: SNYK-JS-TAR-23314617
+   Info: https://snyk.io/vuln/SNYK-JS-TAR-23314617
+   Introduced by: tar
+   Introduced through: safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+Issues to fix by upgrading:
+
+  Upgrade bcrypt@5.1.1 to bcrypt@6.0.0 to fix
+  ✗ Comparison Using Wrong Factors [LOW] [https://security.snyk.io/vuln/SNYK-JS-NODEFETCH-23982455] in node-fetch@2.7.0
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > node-fetch@2.7.0
+  ✗ Improper Neutralization [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-GLOB-23745862] in glob@7.2.3
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > rimraf@3.0.2 > glob@7.2.3
+  ✗ Missing Release of Resource after Effective Lifetime [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-INFLIGHT-6095116] in inflight@1.0.6
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > rimraf@3.0.2 > glob@7.2.3 > inflight@1.0.6
+  ✗ Asymmetric Resource Consumption (Amplification) [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-MINIMATCH-22111072] in minimatch@3.1.5
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > rimraf@3.0.2 > glob@7.2.3 > minimatch@3.1.5
+  ✗ Directory Traversal [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-15032660] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Improper Handling of Unicode Encoding [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-15038581] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Directory Traversal [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-15127355] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Interpretation Conflict [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-17342362] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Incorrect Type Conversion or Cast [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-17909104] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Uncaught Exception [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-17909225] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Uncontrolled Recursion [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-TAR-18319500] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Directory Traversal [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-15307072] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Symlink Attack [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-15416075] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Symlink Attack [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-15456201] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Infinite loop [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-17909068] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-17909152] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314539] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Symlink Attack [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314544] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Improper Neutralization of Null Byte or NUL Character [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314548] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Interpretation Conflict [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314552] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ CRLF Injection [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314556] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Symlink Attack [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314562] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Symlink Attack [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314571] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Improper Neutralization of Null Byte or NUL Character [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314577] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Improper Handling of Highly Compressed Data (Data Amplification) [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314599] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314602] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314605] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Allocation of Resources Without Limits or Throttling [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314608] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Inefficient Algorithmic Complexity [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314611] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Insufficient Verification of Data Authenticity [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314614] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+  ✗ Insufficient Verification of Data Authenticity [HIGH] [https://security.snyk.io/vuln/SNYK-JS-TAR-23314617] in tar@6.2.1
+    introduced by safebox-backend@1.1.0 > bcrypt@5.1.1 > @mapbox/node-pre-gyp@1.0.11 > tar@6.2.1
+
+  Upgrade express-rate-limit@7.5.1 to express-rate-limit@8.7.2 to fix
+  ✗ Improper Enforcement of Behavioral Workflow [MEDIUM] [https://security.snyk.io/vuln/SNYK-JS-EXPRESSRATELIMIT-22552228] in express-rate-limit@7.5.1
+    introduced by safebox-backend@1.1.0 > express-rate-limit@7.5.1
+
+╭───────────────────────────────────────────────────────────────────────────────────────────────╮
+│ Test Summary                                                                                  │
+│                                                                                               │
+│   Organization:      bayans108                                                                │
+│   Test type:         Software Composition Analysis                                            │
+│   Project name:      safebox-backend                                                          │
+│   Project path:      C:\Users\dell\Desktop\سكيور2\SafeBox-Backend-Extended\SafeBox-Backend    │
+│   Target file:       package-lock.json                                                        │
+│                                                                                               │
+│   Total security issues: 32                                                                   │
+│   Ignored: 0 [ 0 CRITICAL  0 HIGH  0 MEDIUM  0 LOW ]                                          │
+│   Open   : 32 [ 0 CRITICAL  20 HIGH  11 MEDIUM  1 LOW ]                                       │
+╰───────────────────────────────────────────────────────────────────────────────────────────────╯
+
+💡 Tip
+
+   Some capabilities, including the ability to apply ignores, are unavailable. Retest the project with the --remote-repo-url parameter or from within a repository to enable full functionality.
+                                                                                                                                                                                                
+
+💡 Tip
+
+   To view ignored issues, use the --include-ignores option.
+                                                            
+
+PS C:\Users\dell\Desktop\سكيور2\SafeBox-Backend-Extended\SafeBox-Backend> 

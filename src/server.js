@@ -1,0 +1,46 @@
+require("dotenv").config();
+const express=require("express");
+const helmet=require("helmet");
+const cors=require("cors");
+const cookieParser=require("cookie-parser");
+const rateLimit=require("express-rate-limit");
+const db=require("./config/database");
+const {requireAuth,requireAdmin}=require("./middleware/auth.middleware");
+const authRoutes=require("./routes/auth.routes");
+const folderRoutes=require("./routes/folders.routes");
+const fileRoutes=require("./routes/files.routes");
+const shareRoutes=require("./routes/shares.routes");
+const publicRoutes=require("./routes/public.routes");
+const adminRoutes=require("./routes/admin.routes");
+
+const app=express(),PORT=Number(process.env.PORT||3000);
+const frontendOrigin=process.env.FRONTEND_ORIGIN||"http://localhost:5500";
+if(!process.env.SESSION_SECRET||process.env.SESSION_SECRET.length<32)throw new Error("SESSION_SECRET must be at least 32 characters.");
+if(!/^[a-f0-9]{64}$/i.test(process.env.FILE_ENCRYPTION_KEY||""))throw new Error("Add a 64-character hexadecimal FILE_ENCRYPTION_KEY to .env.");
+app.disable("x-powered-by");
+app.use(helmet({crossOriginResourcePolicy:{policy:"same-site"}}));
+app.use(cors({origin:frontendOrigin,credentials:true,methods:["GET","POST","PATCH","DELETE","OPTIONS"],allowedHeaders:["Content-Type"]}));
+app.use(express.json({limit:"1mb"}));
+app.use(cookieParser());
+app.use((req,res,next)=>{
+ const unsafe=["POST","PATCH","PUT","DELETE"].includes(req.method);
+ const origin=req.get("Origin");
+ if(unsafe&&origin&&origin!==frontendOrigin)return res.status(403).json({message:"Request origin is not allowed."});
+ next();
+});
+app.use("/api",rateLimit({windowMs:15*60*1000,limit:300,standardHeaders:"draft-7",legacyHeaders:false}));
+app.get("/api/health",(req,res)=>{try{db.prepare("SELECT 1").get();res.json({status:"ok",database:"connected"});}catch(e){res.status(500).json({status:"error",database:"unavailable"});}});
+app.use("/api/auth",authRoutes);
+app.use("/api/shares",publicRoutes);
+app.use("/api/folders",requireAuth,folderRoutes);
+app.use("/api/files",requireAuth,fileRoutes);
+app.use("/api/share-links",requireAuth,shareRoutes);
+app.use("/api/admin",requireAuth,requireAdmin,adminRoutes);
+app.use((req,res)=>res.status(404).json({message:"Route not found."}));
+app.use((err,req,res,next)=>{
+ if(err?.code==="LIMIT_FILE_SIZE")return res.status(413).json({message:"Maximum file size is 10 MB."});
+ if(err?.name==="MulterError")return res.status(400).json({message:err.message});
+ console.error(err);
+ res.status(500).json({message:"Internal server error."});
+});
+app.listen(PORT,()=>console.log(`SafeBox API running at http://localhost:${PORT}`));

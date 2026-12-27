@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeBox | Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>SafeBox Admin</h1>
+    <p>System Administration Panel</p>
+    <button id="logoutBtn">Logout</button>
+  </header>
+
+  <main>
+    <section>
+      <h2>Dashboard Overview</h2>
+      <div id="adminInfo"></div>
+    </section>
+
+    <section>
+      <h2>User Management</h2>
+      <div id="usersContainer">
+        Loading users...
+      </div>
+    </section>
+
+    <section>
+      <h2>Audit Logs</h2>
+      <div id="logsContainer">
+        Loading audit logs...
+      </div>
+    </section>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
